@@ -55,7 +55,7 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@types/node": "^24.19.2",
+    "@types/node": "^26.6.12",
     "@vitest/coverage-v8": "^5.1.0",
     "esbuild": "^0.28.1",
     "eslint": "^10.10.0",
